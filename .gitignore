@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.lighthouse
+shots/
+public/js/
+.cms/
+.cache/
+.vercel
+.env*.local
+src/generated/cms.json
+src/generated/cms-images.json
+public/img/cms-*
+.env

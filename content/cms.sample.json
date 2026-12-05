@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T09:00:00.000Z",
+  "offers": [
+    {
+      "id": "sample-family-feast",
+      "active": true,
+      "title": {
+        "ar": "وليمة العائلة البحرية",
+        "en": "Family seafood feast"
+      },
+      "description": {
+        "ar": "مكس جريل كبير مع أرز صيادية وسلطة فتوش. يكفي 4 أشخاص.",
+        "en": "Large Mix Grill with Sayadiyah rice and fattoush. Serves four."
+      },
+      "badge": {
+        "ar": "وفّر 40 ر.س",
+        "en": "Save SAR 40"
+      },
+      "price": 199,
+      "oldPrice": 239,
+      "starts": null,
+      "ends": "2027-01-15",
+      "image": "mix-grill"
+    },
+    {
+      "id": "sample-dynamite",
+      "active": true,
+      "title": {
+        "ar": "ثلاثاء الديناميت",
+        "en": "Dynamite Tuesday"
+      },
+      "description": {
+        "ar": "ديناميت شريمب جامبو بسعر خاص كل يوم ثلاثاء.",
+        "en": "Jumbo Dynamite Shrimp at a special price every Tuesday."
+      },
+      "badge": {
+        "ar": "خصم 20%",
+        "en": "20% off"
+      },
+      "price": 55,
+      "oldPrice": 69,
+      "starts": null,
+      "ends": null,
+      "image": "dynamite-shrimp"
+    },
+    {
+      "id": "sample-om-ali",
+      "active": true,
+      "title": {
+        "ar": "أم علي على حسابنا",
+        "en": "Om Ali on the house"
+      },
+      "description": {
+        "ar": "مع أي طاجن كابوريا أو طاجن فيش فاكتوري السوبر.",
+        "en": "With any crab casserole or the Fish Factory Super Casserole."
+      },
+      "badge": {
+        "ar": "حلى مجاني",
+        "en": "Free dessert"
+      },
+      "price": null,
+      "oldPrice": null,
+      "starts": null,
+      "ends": null,
+      "image": "omm-ali"
+    }
+  ],
+  "prices": {
+    "hummus": [
+      14
+    ],
+    "lobster": [
+      299
+    ]
+  }
+}
